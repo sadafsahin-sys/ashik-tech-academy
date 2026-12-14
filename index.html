@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ashik Tech Solution & Computer Academy | ২নং গেইট বাজার, চট্টগ্রাম বিশ্ববিদ্যালয়</title>
+  <title>Ashik Tech Solution &amp; Computer Academy | ২নং গেইট বাজার, চট্টগ্রাম বিশ্ববিদ্যালয়</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -137,14 +137,14 @@
     }
 
     .hero {
-      padding: 72px 0 60px;
+      padding: 68px 0 56px;
       background: radial-gradient(circle at top right, rgba(14, 165, 233, 0.16), transparent 55%);
       border-bottom: 1px solid var(--border);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
+      grid-template-columns: 1.15fr 0.85fr;
       gap: 36px;
       align-items: center;
     }
@@ -156,21 +156,21 @@
       border: 1px solid rgba(56, 189, 248, 0.3);
       padding: 5px 14px;
       border-radius: 999px;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       font-weight: 600;
       margin-bottom: 16px;
     }
 
     .hero h1 {
-      font-size: 2.35rem;
+      font-size: 2.3rem;
       line-height: 1.25;
       margin-bottom: 16px;
     }
 
     .hero p {
       color: var(--muted);
-      font-size: 1.08rem;
-      margin-bottom: 26px;
+      font-size: 1.06rem;
+      margin-bottom: 24px;
     }
 
     .hero-actions {
@@ -179,11 +179,28 @@
       gap: 14px;
     }
 
+    .hero-media-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+    }
+
+    .hero-png {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      background: #ffffff;
+    }
+
     .hero-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 24px;
+      margin-top: 28px;
     }
 
     .hero-card h3 {
@@ -195,7 +212,8 @@
     .hero-list {
       list-style: none;
       display: grid;
-      gap: 10px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px 20px;
       font-size: 0.98rem;
     }
 
@@ -268,6 +286,51 @@
       color: var(--muted);
       font-size: 0.95rem;
       margin-bottom: 16px;
+    }
+
+    .poster-showcase {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 32px;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .poster-img {
+      display: block;
+      width: 100%;
+      max-width: 420px;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 12px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+    }
+
+    .poster-details h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+
+    .poster-details p {
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .site-url-pill {
+      display: inline-block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #38bdf8;
+      background: rgba(14, 165, 233, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 8px 14px;
+      border-radius: 8px;
+      margin-bottom: 20px;
     }
 
     .table-wrap {
@@ -349,8 +412,15 @@
       gap: 20px;
     }
 
+    .footer-url {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #38bdf8;
+      font-weight: 700;
+      margin-top: 6px;
+    }
+
     @media (max-width: 860px) {
-      .hero-grid, .grid-3 {
+      .hero-grid, .grid-3, .poster-showcase, .hero-list {
         grid-template-columns: 1fr;
       }
       .nav-links a:not(.btn) {
@@ -375,22 +445,32 @@
         <a href="#batches">ব্যাচ সময়সূচি</a>
         <a href="#services">আইটি সলিউশন</a>
         <a href="#contact">যোগাযোগ</a>
-        <a href="#admission" class="btn btn-primary">অনলাইন ভর্তি</a>
+        <a href="#admission" class="btn btn-primary">ভর্তি আবেদন</a>
       </nav>
     </div>
   </header>
 
   <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <span class="tag">নতুন ব্যাচে ভর্তি চলছে • ২নং গেইট বাজার, চবি</span>
-        <h1>প্র্যাকটিক্যাল কম্পিউটার প্রশিক্ষণ ও আধুনিক আইটি সলিউশন</h1>
-        <p>
-          দক্ষ প্রশিক্ষকের তত্ত্বাবধানে হাতে-কলমে কম্পিউটার অফিস অ্যাপ্লিকেশন, গ্রাফিক ডিজাইন, ওয়েব ডেভেলপমেন্ট, ফ্রিল্যান্সিং এবং হার্ডওয়্যার ও নেটওয়ার্কিং শিখুন।
-        </p>
-        <div class="hero-actions">
-          <a href="#admission" class="btn btn-primary">এখনই ভর্তি আবেদন করুন</a>
-          <a href="#courses" class="btn btn-outline">কোর্সগুলো দেখুন</a>
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="tag">ভর্তি শুরু ২০ ডিসেম্বর ২০২৬ • ২নং গেইট বাজার, চবি</span>
+          <h1>প্র্যাকটিক্যাল কম্পিউটার প্রশিক্ষণ ও আধুনিক আইটি সলিউশন</h1>
+          <p>
+            দক্ষ প্রশিক্ষকের তত্ত্বাবধানে হাতে-কলমে কম্পিউটার অফিস অ্যাপ্লিকেশন, গ্রাফিক ডিজাইন, ওয়েব ডেভেলপমেন্ট, ফ্রিল্যান্সিং এবং হার্ডওয়্যার ও নেটওয়ার্কিং শিখুন।
+          </p>
+          <div class="hero-actions">
+            <a href="#admission" class="btn btn-primary">এখনই ভর্তি আবেদন করুন</a>
+            <a href="#courses" class="btn btn-outline">কোর্সগুলো দেখুন</a>
+          </div>
+        </div>
+
+        <div class="hero-media-card">
+          <img
+            src="assets/hero-illustration.png"
+            alt="Ashik Tech Solution & Computer Academy প্রশিক্ষক ও শিক্ষার্থী"
+            class="hero-png"
+          />
         </div>
       </div>
 
@@ -402,6 +482,7 @@
           <li>কোর্স শেষে ভেরিফায়েড সার্টিফিকেট প্রদান</li>
           <li>সকাল, বিকাল ও সান্ধ্যকালীন সুবিধাজনক ব্যাচ টাইম</li>
           <li>কোর্স পরবর্তী ফ্রিল্যান্সিং ও ক্যারিয়ার গাইডলাইন</li>
+          <li>লাইফটাইম ল্যাব ও গাইডলাইন সাপোর্ট</li>
         </ul>
       </div>
     </div>
@@ -478,6 +559,32 @@
     </div>
   </section>
 
+  <section id="poster" style="padding-top: 0;">
+    <div class="container">
+      <div class="poster-showcase">
+        <div>
+          <img
+            src="assets/admission-poster.png"
+            alt="Ashik Tech Solution & Computer Academy Admission Poster"
+            class="poster-img"
+          />
+        </div>
+        <div class="poster-details">
+          <span class="tag">ভর্তি শুরু ২০ ডিসেম্বর ২০২৬</span>
+          <h3>Ashik Tech Solution &amp; Computer Academy</h3>
+          <p>
+            ২নং গেইট বাজার, চট্টগ্রাম বিশ্ববিদ্যালয় প্রাঙ্গণে হাতে-কলমে কম্পিউটার প্রশিক্ষণ ও টেকনিক্যাল সাপোর্টের জন্য আমাদের নতুন সেশনের ভর্তি শুরু হচ্ছে ২০ ডিসেম্বর ২০২৬ থেকে।
+          </p>
+          <div class="site-url-pill">https://ashik-tech-academy.netlify.app</div>
+          <div class="hero-actions">
+            <a href="#admission" class="btn btn-primary">ভর্তি ফর্মে যান</a>
+            <a href="assets/admission-poster.png" download class="btn btn-outline">পোস্টার ডাউনলোড</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="batches" style="background: rgba(255,255,255,0.015); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
     <div class="container">
       <div class="section-head">
@@ -512,7 +619,7 @@
               <td>Batch-03 (Evening)</td>
               <td>শনি, সোম, বুধ</td>
               <td>সন্ধ্যা ০৬:৩০ – ০৮:০০</td>
-              <td style="color: #38bdf8; font-weight: 600;">ভর্তি চলছে</td>
+              <td style="color: #38bdf8; font-weight: 600;">ভর্তি শুরু ২০ ডিসেম্বর ২০২৬</td>
             </tr>
           </tbody>
         </table>
@@ -546,8 +653,8 @@
   <section id="admission">
     <div class="container">
       <div class="admission-box">
-        <h2>অনলাইন ভর্তি আবেদন ফর্ম</h2>
-        <p>নিচের বাটনে ক্লিক করে আপনার তথ্য দিয়ে আবেদন সম্পন্ন করুন। আবেদন করার পর আমাদের টিম থেকে WhatsApp-এ কনফার্মেশন পাঠানো হবে।</p>
+        <h2>ভর্তি আবেদন ফর্ম</h2>
+        <p>২০ ডিসেম্বর ২০২৬ থেকে শুরু হওয়া সেশনে আসন নিশ্চিত করতে নিচের বাটনে ক্লিক করে আবেদন সম্পন্ন করুন। আবেদন করার পর আমাদের টিম থেকে WhatsApp-এ কনফার্মেশন পাঠানো হবে।</p>
 
         <div class="admission-actions">
           <a href="https://docs.google.com/forms/d/e/1FAIpQLSfV-RhUkMTezapnsj1Ec8g2JOyZ8P6bch9zHmOO4wdb9tDYTg/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size: 1.05rem; padding: 13px 28px;">
@@ -570,6 +677,7 @@
       <div>
         <h3 style="color: #fff; margin-bottom: 6px;">Ashik Tech Solution &amp; Computer Academy</h3>
         <p>ঠিকানা: ২নং গেইট বাজার, চট্টগ্রাম বিশ্ববিদ্যালয়, হাটহাজারী, চট্টগ্রাম।</p>
+        <p class="footer-url">https://ashik-tech-academy.netlify.app</p>
       </div>
       <div>
         <p><strong style="color: #fff;">ফোন / WhatsApp:</strong> <a href="tel:01679558434">01679558434</a>, <a href="tel:01716588657">01716588657</a></p>
