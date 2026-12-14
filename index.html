@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashik Tech Solution & Computer Academy | ২নং গেইট বাজার, চট্টগ্রাম বিশ্ববিদ্যালয়</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --card: #1e293b;
+      --primary: #0ea5e9;
+      --primary-hover: #0284c7;
+      --accent: #22c55e;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, .brand {
+      font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 17, 32, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+    }
+
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      background: linear-gradient(135deg, var(--primary), #38bdf8);
+      color: #0b1120;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #0b1120;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      color: #fff;
+    }
+
+    .btn-whatsapp {
+      background: var(--accent);
+      color: #052e16;
+    }
+
+    .btn-whatsapp:hover {
+      background: #16a34a;
+      color: #fff;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .hero {
+      padding: 72px 0 60px;
+      background: radial-gradient(circle at top right, rgba(14, 165, 233, 0.16), transparent 55%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(14, 165, 233, 0.14);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: 2.35rem;
+      line-height: 1.25;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      margin-bottom: 26px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .hero-card h3 {
+      color: #38bdf8;
+      margin-bottom: 14px;
+      font-size: 1.2rem;
+    }
+
+    .hero-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.98rem;
+    }
+
+    .hero-list li {
+      padding-left: 22px;
+      position: relative;
+    }
+
+    .hero-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    section {
+      padding: 64px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+
+    .section-head h2 {
+      font-size: 1.9rem;
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--primary);
+    }
+
+    .course-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      color: #38bdf8;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .card h3 {
+      font-size: 1.18rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: rgba(14, 165, 233, 0.08);
+      color: #38bdf8;
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .admission-box {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 16px;
+      padding: 36px;
+      text-align: center;
+    }
+
+    .admission-box h2 {
+      font-size: 1.85rem;
+      margin-bottom: 10px;
+    }
+
+    .admission-box p {
+      color: var(--muted);
+      max-width: 620px;
+      margin: 0 auto 24px;
+    }
+
+    .admission-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .form-placeholder {
+      margin-top: 24px;
+      padding: 18px;
+      border: 1px dashed rgba(56, 189, 248, 0.45);
+      border-radius: 12px;
+      background: rgba(11, 17, 32, 0.6);
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0;
+      background: #070b14;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .grid-3 {
+        grid-template-columns: 1fr;
+      }
+      .nav-links a:not(.btn) {
+        display: none;
+      }
+      .hero h1 {
+        font-size: 1.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-badge">ATCA</span>
+        <span>Ashik Tech Solution &amp; Computer Academy</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#courses">কোর্সসমূহ</a>
+        <a href="#batches">ব্যাচ সময়সূচি</a>
+        <a href="#services">আইটি সলিউশন</a>
+        <a href="#contact">যোগাযোগ</a>
+        <a href="#admission" class="btn btn-primary">অনলাইন ভর্তি</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">নতুন ব্যাচে ভর্তি চলছে • ২নং গেইট বাজার, চবি</span>
+        <h1>প্র্যাকটিক্যাল কম্পিউটার প্রশিক্ষণ ও আধুনিক আইটি সলিউশন</h1>
+        <p>
+          দক্ষ প্রশিক্ষকের তত্ত্বাবধানে হাতে-কলমে কম্পিউটার অফিস অ্যাপ্লিকেশন, গ্রাফিক ডিজাইন, ওয়েব ডেভেলপমেন্ট, ফ্রিল্যান্সিং এবং হার্ডওয়্যার ও নেটওয়ার্কিং শিখুন।
+        </p>
+        <div class="hero-actions">
+          <a href="#admission" class="btn btn-primary">এখনই ভর্তি আবেদন করুন</a>
+          <a href="#courses" class="btn btn-outline">কোর্সগুলো দেখুন</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>কেন Ashik Tech Academy সেরা?</h3>
+        <ul class="hero-list">
+          <li>প্রতিটি শিক্ষার্থীর জন্য আলাদা পিসি ও প্র্যাকটিক্যাল ল্যাব সুবিধা</li>
+          <li>অফিস ও ফ্রিল্যান্সিং মার্কেটপ্লেস উপযোগী আপডেটেড সিলেবাস</li>
+          <li>কোর্স শেষে ভেরিফায়েড সার্টিফিকেট প্রদান</li>
+          <li>সকাল, বিকাল ও সান্ধ্যকালীন সুবিধাজনক ব্যাচ টাইম</li>
+          <li>কোর্স পরবর্তী ফ্রিল্যান্সিং ও ক্যারিয়ার গাইডলাইন</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="container">
+      <div class="section-head">
+        <h2>আমাদের প্রশিক্ষণ কোর্সসমূহ</h2>
+        <p>শিক্ষার্থী, চাকরিজীবী ও ফ্রিল্যান্সারদের জন্য সময়োপযোগী প্র্যাকটিক্যাল কোর্স</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="course-meta">
+            <span>মেয়াদ: ৩ মাস</span>
+            <span>প্র্যাকটিক্যাল ল্যাব</span>
+          </div>
+          <h3>Computer Fundamentals &amp; Office Application</h3>
+          <p>কম্পিউটার বেসিক, বাংলা ও ইংরেজি টাইপিং, MS Word, MS Excel, MS PowerPoint এবং ইন্টারনেট ও ইমেইল ব্যবহার।</p>
+          <a href="#admission" class="btn btn-outline">আবেদন করুন →</a>
+        </div>
+
+        <div class="card">
+          <div class="course-meta">
+            <span>মেয়াদ: ৩ মাস</span>
+            <span>প্রজেক্ট ভিত্তিক</span>
+          </div>
+          <h3>Professional Graphic Design</h3>
+          <p>Adobe Photoshop ও Illustrator দিয়ে লোগো, ব্যানার, সোশ্যাল মিডিয়া পোস্ট, বিজনেস কার্ড ও প্রিন্ট ডিজাইন।</p>
+          <a href="#admission" class="btn btn-outline">আবেদন করুন →</a>
+        </div>
+
+        <div class="card">
+          <div class="course-meta">
+            <span>মেয়াদ: ৩ মাস</span>
+            <span>লাইভ প্রজেক্ট</span>
+          </div>
+          <h3>Web Design &amp; Development</h3>
+          <p>HTML, CSS, জাভাস্ক্রিপ্ট বেসিক এবং WordPress দিয়ে রেসপন্সিভ ওয়েবসাইট তৈরি ও ডোমেইন-হোস্টিং ম্যানেজমেন্ট।</p>
+          <a href="#admission" class="btn btn-outline">আবেদন করুন →</a>
+        </div>
+
+        <div class="card">
+          <div class="course-meta">
+            <span>মেয়াদ: ২ মাস</span>
+            <span>মার্কেটপ্লেস গাইড</span>
+          </div>
+          <h3>Freelancing &amp; AI Productivity</h3>
+          <p>Fiverr ও Upwork অ্যাকাউন্ট সেটআপ, ক্লায়েন্ট কমিউনিকেশন এবং আধুনিক AI টুল ব্যবহার করে দ্রুত কাজ করার কৌশল।</p>
+          <a href="#admission" class="btn btn-outline">আবেদন করুন →</a>
+        </div>
+
+        <div class="card">
+          <div class="course-meta">
+            <span>মেয়াদ: ২ মাস</span>
+            <span>হ্যান্ডস-অন</span>
+          </div>
+          <h3>IT Support &amp; Hardware Troubleshooting</h3>
+          <p>পিসি অ্যাসেম্বলিং, উইন্ডোজ/লিনাক্স ইনস্টলেশন, নেটওয়ার্কিং বেসিক এবং সাধারণ হার্ডওয়্যার সমস্যা সমাধান।</p>
+          <a href="#admission" class="btn btn-outline">আবেদন করুন →</a>
+        </div>
+
+        <div class="card">
+          <div class="course-meta">
+            <span>স্পেশাল ব্যাচ</span>
+            <span>পোস্ট-SSC / HSC</span>
+          </div>
+          <h3>ICT &amp; Academic Computer Program</h3>
+          <p>স্কুল-কলেজ শিক্ষার্থীদের জন্য আইসিটি প্র্যাকটিক্যাল, প্রেজেন্টেশন তৈরি এবং ডিজিটাল স্কিল ডেভেলপমেন্ট।</p>
+          <a href="#admission" class="btn btn-outline">আবেদন করুন →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="batches" style="background: rgba(255,255,255,0.015); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-head">
+        <h2>চলমান ব্যাচ ও সময়সূচি</h2>
+        <p>আপনার সুবিধামতো যেকোনো একটি ব্যাচ বেছে নিতে পারেন</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ব্যাচের নাম</th>
+              <th>ক্লাসের দিন</th>
+              <th>সময়</th>
+              <th>অবস্থা</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Batch-01 (Morning)</td>
+              <td>শনি, সোম, বুধ</td>
+              <td>সকাল ১০:০০ – ১১:৩০</td>
+              <td style="color: var(--accent); font-weight: 600;">আসন খালি আছে</td>
+            </tr>
+            <tr>
+              <td>Batch-02 (Afternoon)</td>
+              <td>রবি, মঙ্গল, বৃহস্পতি</td>
+              <td>বিকাল ০৩:৩০ – ০৫:০০</td>
+              <td style="color: var(--accent); font-weight: 600;">আসন খালি আছে</td>
+            </tr>
+            <tr>
+              <td>Batch-03 (Evening)</td>
+              <td>শনি, সোম, বুধ</td>
+              <td>সন্ধ্যা ০৬:৩০ – ০৮:০০</td>
+              <td style="color: #38bdf8; font-weight: 600;">ভর্তি চলছে</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>Ashik Tech Solution — আইটি ও টেকনিক্যাল সেবা</h2>
+        <p>প্রশিক্ষণের পাশাপাশি প্রতিষ্ঠান ও ব্যক্তিগত কাজের জন্য বিশ্বস্ত টেক সাপোর্ট</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>কম্পিউটার ও ল্যাপটপ সার্ভিসিং</h3>
+          <p>হার্ডওয়্যার রিপেয়ার, সফটওয়্যার ইনস্টলেশন, আপগ্রেড এবং নিয়মিত মেইনটেন্যান্স সেবা।</p>
+        </div>
+        <div class="card">
+          <h3>সফটওয়্যার ও ওয়েব ডেভেলপমেন্ট</h3>
+          <p>শিক্ষাপ্রতিষ্ঠান ও ব্যবসার জন্য কাস্টম ডেস্কটপ সফটওয়্যার, ওয়েবসাইট ও অটোমেশন সলিউশন।</p>
+        </div>
+        <div class="card">
+          <h3>নেটওয়ার্কিং ও অফিস আইটি সাপোর্ট</h3>
+          <p>ওয়াই-ফাই রাউটার কনফিগারেশন, ল্যাব নেটওয়ার্ক সেটআপ এবং আইটি কনসালটেন্সি।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="admission">
+    <div class="container">
+      <div class="admission-box">
+        <h2>অনলাইন ভর্তি আবেদন ফর্ম</h2>
+        <p>নিচের বাটনে ক্লিক করে আপনার তথ্য দিয়ে আবেদন সম্পন্ন করুন। আবেদন করার পর আমাদের টিম থেকে WhatsApp-এ কনফার্মেশন পাঠানো হবে।</p>
+
+        <div class="admission-actions">
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfV-RhUkMTezapnsj1Ec8g2JOyZ8P6bch9zHmOO4wdb9tDYTg/viewform" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-size: 1.05rem; padding: 13px 28px;">
+            ভর্তি ফর্ম পূরণ করুন (Google Form)
+          </a>
+          <a href="https://wa.me/8801679558434" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" style="font-size: 1.05rem; padding: 13px 24px;">
+            WhatsApp-এ মেসেজ দিন
+          </a>
+        </div>
+
+        <div class="form-placeholder">
+          <strong>সরাসরি যোগাযোগ ও সহায়তা:</strong> <a href="tel:01679558434" style="color: #fff; font-weight: 700;">01679558434</a>, <a href="tel:01716588657" style="color: #fff; font-weight: 700;">01716588657</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3 style="color: #fff; margin-bottom: 6px;">Ashik Tech Solution &amp; Computer Academy</h3>
+        <p>ঠিকানা: ২নং গেইট বাজার, চট্টগ্রাম বিশ্ববিদ্যালয়, হাটহাজারী, চট্টগ্রাম।</p>
+      </div>
+      <div>
+        <p><strong style="color: #fff;">ফোন / WhatsApp:</strong> <a href="tel:01679558434">01679558434</a>, <a href="tel:01716588657">01716588657</a></p>
+        <p><strong style="color: #fff;">অফিস সময়:</strong> সকাল ৯:০০ – রাত ৮:০০</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
